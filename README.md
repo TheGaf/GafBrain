@@ -1,22 +1,24 @@
 # GafBrain
 
-> **What if your chat agent had a persistent memory? **
+> I thought I was building a better memory for my AI.
+>
+> I accidentally built an intelligence engine for myself.
 
-More than that: what if it could remember past conversations VERBATIM? Could pull up old code or images VERBATIM? Not just a simple memory of you, but the full you.
+GafBrain turns your exported ChatGPT conversations into a private, searchable archive you can use with any AI that can read your files.
 
-Well, now you can.
+I can ask, “Why did I abandon the first version of this project?” Then I can go back to the conversation where I made that call and see what I actually said.
 
-GafBrain turns your exported ChatGPT history into portable memory you control.
+- **Private.** You choose where your archive lives. You can build and search it locally. If you share files with an AI service, its data policies apply.
+- **Verbatim.** Keep the original export alongside a searchable index. Find the exact words, the code you tried and the context around a decision.
+- **Intelligent.** Use the timeline and search results to connect ideas across conversations. Ask your AI what changed between the first sketch and the working version, then check its answer against the originals.
 
-Projects. Decisions. Ideas. Things you tried. Things you changed your mind about. Instead of starting from zero with every AI, you keep the history and let the AI search it.
+**3.2.0-alpha** · The public compiler imports ChatGPT exports. Claude and Gemini imports are planned.
 
-The public framework is currently **3.2.0-alpha**.
+[Try it without code](#try-it-without-code) · [Build your Brain locally](#quick-start) · [See example questions](#example-questions)
 
 ---
 
-# Two Ways In
-
-## The easy version — no code
+## Try it without code
 
 You can get most of the idea without running the compiler:
 
@@ -35,15 +37,7 @@ For smaller archives, this may be all you need. Large archives can become awkwar
 
 # The Full GafBrain
 
-```text
-Your Data
-    ↓
-GafBrain Compiler
-    ↓
-Your Brain
-    ↓
-ChatGPT / Claude / Gemini / whatever comes next
-```
+Your original export stays intact. The compiler builds a searchable Brain that you can rebuild or move when you switch AI tools.
 
 GafBrain compiles your archive into a private Brain with:
 
@@ -81,7 +75,7 @@ GafBrain compiles your archive into a private Brain with:
 - Presentations
 - Code
 
-There's no reason these can't work right now, but I haven't fully tested with other agents or APIs. I myself have incorporated my full Linkedin, Reddit, and Google ecosystem (Drive, Gmail, Calendar) for a more complete Brain.
+My own Brain also includes LinkedIn, Reddit and Google data. Those custom imports are separate from the public compiler.
 
 The public repo is the framework. Your generated private Brain is your data and can evolve separately.
 
